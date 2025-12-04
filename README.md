@@ -15,7 +15,9 @@ Finally, Langchain is used to handle the interactions between these services as 
 ## Training
 
 The training step involves the following: ![Training Flowchart](visuals/training_flow.png)
-Firstly, place the big_data foler in the train folder. For each catergory of data (e.g. car), produce an vertical and horizontal azimuth, and RGB image and a depth image: ![Training Inputs](visuals/training_inputs.png)
+
+Firstly, place the big_data folder in the train folder. For each catergory of data (e.g. car), produce an vertical and horizontal azimuth, and RGB image and a depth image: ![Training Inputs](visuals/training_inputs.png)
+
 The camera used for the RGB and Depth images in this system was the RealSense D435.
 
 train/data_handling contains some ways scripts to convert from .npy files to .jpgs. The following scripts are available once the folder paths in the scripts have been changed accordingly:
@@ -47,6 +49,7 @@ python train/client/client.py
 ## Execution
 
 Once the all_summaries.jsonl file is ready, the execution step involves the following: ![Execution Flowchart](visuals/execution_flow.png)
+
 Running the server script will initialise the Pinecone index and store the jsonl file as embeddings. This index can be accessed using a retriver which will fetch the 3 most relevant embeddings to the real-time graphs from the sensor.
 
 ```bash
