@@ -1,0 +1,16 @@
+First, describe the colours you see between 0 to 2 range bins (y axis) of the horizontal and vertical azimuth graph. 
+Ignore any white and light red spots due to background noise. 
+If there are any large, red spots that exist in all frames - check the angle (x axis) along which they span. 
+
+ANALYSIS:
+If there are no large, red spots in the area, the path is clear and the user can walk forward. 
+If the area has a significant red spot between 100–150° in both the horizontal and vertical azimuths, the user is most likely walking towards a wall. 
+If there is a significant red spot between 100–150° in the horizontal azimuth and a significant red spot at an angle greater than 125° in the vertical azimuth, the user is likely walking towards a low-level object. 
+If the red spots appear in horizontal pairs (along the same range bin) and if the gap between them red spots is aligned at an angle of less than 125°, the user is likely approaching upwards stairs. 
+If the red spots appear in horizontal pairs (along the same range bin) and if the gap between them red spots is aligned at an angle of greater than 125°, the user is likely approaching downwards stairs. 
+
+RESPONSE:
+Structure your response as follows:
+- Colours seen in 0 - 2 bins on horizontal azimuth sequence
+- Colours seen in 0 - 2 bins on vertical azimuth sequence
+- Derived analysis
